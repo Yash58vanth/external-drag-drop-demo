@@ -2376,10 +2376,16 @@ img {
 					<a href="_scheduler_types_scheduler_types_d_.eventsettings.html#allowediting" class="tsd-kind-icon">allow<wbr>Editing</a>
 				</li>
 				<li class=" tsd-kind-property tsd-parent-kind-interface">
+					<a href="_scheduler_types_scheduler_types_d_.eventsettings.html#buffertemplate" class="tsd-kind-icon">buffer<wbr>Template</a>
+				</li>
+				<li class=" tsd-kind-property tsd-parent-kind-interface">
 					<a href="_scheduler_types_scheduler_types_d_.eventsettings.html#datasource" class="tsd-kind-icon">data<wbr>Source</a>
 				</li>
 				<li class=" tsd-kind-property tsd-parent-kind-interface">
 					<a href="_scheduler_types_scheduler_types_d_.eventsettings.html#editfollowingevents" class="tsd-kind-icon">edit<wbr>Following<wbr>Events</a>
+				</li>
+				<li class=" tsd-kind-property tsd-parent-kind-interface">
+					<a href="_scheduler_types_scheduler_types_d_.eventsettings.html#enablebuffer" class="tsd-kind-icon">enable<wbr>Buffer</a>
 				</li>
 				<li class=" tsd-kind-property tsd-parent-kind-interface">
 					<a href="_scheduler_types_scheduler_types_d_.eventsettings.html#fields" class="tsd-kind-icon">fields</a>
@@ -2432,8 +2438,10 @@ img {
 							<li class="tsd-kind-property tsd-parent-kind-interface"><a href="_scheduler_types_scheduler_types_d_.eventsettings.html#allowadding" class="tsd-kind-icon">allow<wbr>Adding</a></li>
 							<li class="tsd-kind-property tsd-parent-kind-interface"><a href="_scheduler_types_scheduler_types_d_.eventsettings.html#allowdeleting" class="tsd-kind-icon">allow<wbr>Deleting</a></li>
 							<li class="tsd-kind-property tsd-parent-kind-interface"><a href="_scheduler_types_scheduler_types_d_.eventsettings.html#allowediting" class="tsd-kind-icon">allow<wbr>Editing</a></li>
+							<li class="tsd-kind-property tsd-parent-kind-interface"><a href="_scheduler_types_scheduler_types_d_.eventsettings.html#buffertemplate" class="tsd-kind-icon">buffer<wbr>Template</a></li>
 							<li class="tsd-kind-property tsd-parent-kind-interface"><a href="_scheduler_types_scheduler_types_d_.eventsettings.html#datasource" class="tsd-kind-icon">data<wbr>Source</a></li>
 							<li class="tsd-kind-property tsd-parent-kind-interface"><a href="_scheduler_types_scheduler_types_d_.eventsettings.html#editfollowingevents" class="tsd-kind-icon">edit<wbr>Following<wbr>Events</a></li>
+							<li class="tsd-kind-property tsd-parent-kind-interface"><a href="_scheduler_types_scheduler_types_d_.eventsettings.html#enablebuffer" class="tsd-kind-icon">enable<wbr>Buffer</a></li>
 							<li class="tsd-kind-property tsd-parent-kind-interface"><a href="_scheduler_types_scheduler_types_d_.eventsettings.html#fields" class="tsd-kind-icon">fields</a></li>
 							<li class="tsd-kind-property tsd-parent-kind-interface"><a href="_scheduler_types_scheduler_types_d_.eventsettings.html#ignorewhitespace" class="tsd-kind-icon">ignore<wbr>Whitespace</a></li>
 							<li class="tsd-kind-property tsd-parent-kind-interface"><a href="_scheduler_types_scheduler_types_d_.eventsettings.html#query" class="tsd-kind-icon">query</a></li>
@@ -2453,7 +2461,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">allow<wbr>Adding<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">boolean</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/scheduler/types/scheduler-types.d.ts:1268</li>
+						<li>Defined in src/scheduler/types/scheduler-types.d.ts:1271</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -2474,7 +2482,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">allow<wbr>Deleting<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">boolean</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/scheduler/types/scheduler-types.d.ts:1275</li>
+						<li>Defined in src/scheduler/types/scheduler-types.d.ts:1278</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -2495,7 +2503,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">allow<wbr>Editing<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">boolean</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/scheduler/types/scheduler-types.d.ts:1261</li>
+						<li>Defined in src/scheduler/types/scheduler-types.d.ts:1264</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -2511,12 +2519,54 @@ img {
 				</div>
 			</section>
 			<section class="tsd-panel tsd-member tsd-kind-property tsd-parent-kind-interface">
+				<a name="buffertemplate" class="tsd-anchor"></a>
+				<h3><span class="tsd-flag ts-flagOptional">Optional</span> buffer<wbr>Template</h3>
+				<div class="tsd-signature tsd-kind-icon">buffer<wbr>Template<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span>props<span class="tsd-signature-symbol">: </span><a href="_scheduler_types_scheduler_types_d_.eventbuffertemplateprops.html" class="tsd-signature-type">EventBufferTemplateProps</a><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><span class="tsd-signature-type">ReactNode</span></div>
+				<aside class="tsd-sources">
+					<ul>
+						<li>Defined in src/scheduler/types/scheduler-types.d.ts:1299</li>
+					</ul>
+				</aside>
+				<div class="tsd-comment tsd-typography">
+					<div class="lead">
+						<p>Provides a custom React component to render the content of each buffer block, called once for the pre-buffer and once for the post-buffer.
+						The scheduler keeps the block&#39;s position, size and classes; the template only replaces its content.</p>
+					</div>
+					<dl class="tsd-comment-tags">
+						<dt>default</dt>
+						<dd><p>null</p>
+						</dd>
+					</dl>
+				</div>
+				<div class="tsd-type-declaration">
+					<h4>Type declaration</h4>
+					<ul class="tsd-parameters">
+						<li class="tsd-parameter-siganture">
+							<ul class="tsd-signatures tsd-kind-type-literal tsd-parent-kind-property">
+								<li class="tsd-signature tsd-kind-icon"><span class="tsd-signature-symbol">(</span>props<span class="tsd-signature-symbol">: </span><a href="_scheduler_types_scheduler_types_d_.eventbuffertemplateprops.html" class="tsd-signature-type">EventBufferTemplateProps</a><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">ReactNode</span></li>
+							</ul>
+							<ul class="tsd-descriptions">
+								<li class="tsd-description">
+									<h4 class="tsd-parameters-title">Parameters</h4>
+									<ul class="tsd-parameters">
+										<li>
+											<h5>props: <a href="_scheduler_types_scheduler_types_d_.eventbuffertemplateprops.html" class="tsd-signature-type">EventBufferTemplateProps</a></h5>
+										</li>
+									</ul>
+									<h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">ReactNode</span></h4>
+								</li>
+							</ul>
+						</li>
+					</ul>
+				</div>
+			</section>
+			<section class="tsd-panel tsd-member tsd-kind-property tsd-parent-kind-interface">
 				<a name="datasource" class="tsd-anchor"></a>
 				<h3><span class="tsd-flag ts-flagOptional">Optional</span> data<wbr>Source</h3>
 				<div class="tsd-signature tsd-kind-icon">data<wbr>Source<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Record</span><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">unknown</span><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">[]</span><span class="tsd-signature-symbol"> | </span><span class="tsd-signature-type">DataManager</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/scheduler/types/scheduler-types.d.ts:1247</li>
+						<li>Defined in src/scheduler/types/scheduler-types.d.ts:1250</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -2537,7 +2587,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">edit<wbr>Following<wbr>Events<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">boolean</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/scheduler/types/scheduler-types.d.ts:1312</li>
+						<li>Defined in src/scheduler/types/scheduler-types.d.ts:1329</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -2555,12 +2605,33 @@ img {
 				</div>
 			</section>
 			<section class="tsd-panel tsd-member tsd-kind-property tsd-parent-kind-interface">
+				<a name="enablebuffer" class="tsd-anchor"></a>
+				<h3><span class="tsd-flag ts-flagOptional">Optional</span> enable<wbr>Buffer</h3>
+				<div class="tsd-signature tsd-kind-icon">enable<wbr>Buffer<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">boolean</span></div>
+				<aside class="tsd-sources">
+					<ul>
+						<li>Defined in src/scheduler/types/scheduler-types.d.ts:1292</li>
+					</ul>
+				</aside>
+				<div class="tsd-comment tsd-typography">
+					<div class="lead">
+						<p>Enables or disables event buffers (the <code>preBuffer</code> / <code>postBuffer</code> fields) for the whole scheduler.
+						When disabled, buffers are not drawn, not counted in conflict checks and not shown in the editor; their values stay in the data.</p>
+					</div>
+					<dl class="tsd-comment-tags">
+						<dt>default</dt>
+						<dd><p>true</p>
+						</dd>
+					</dl>
+				</div>
+			</section>
+			<section class="tsd-panel tsd-member tsd-kind-property tsd-parent-kind-interface">
 				<a name="fields" class="tsd-anchor"></a>
 				<h3><span class="tsd-flag ts-flagOptional">Optional</span> fields</h3>
 				<div class="tsd-signature tsd-kind-icon">fields<span class="tsd-signature-symbol">:</span> <a href="_scheduler_types_scheduler_types_d_.eventfields.html" class="tsd-signature-type">EventFields</a></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/scheduler/types/scheduler-types.d.ts:1254</li>
+						<li>Defined in src/scheduler/types/scheduler-types.d.ts:1257</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -2581,7 +2652,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">ignore<wbr>Whitespace<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">boolean</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/scheduler/types/scheduler-types.d.ts:1296</li>
+						<li>Defined in src/scheduler/types/scheduler-types.d.ts:1313</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -2602,7 +2673,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">query<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Query</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/scheduler/types/scheduler-types.d.ts:1303</li>
+						<li>Defined in src/scheduler/types/scheduler-types.d.ts:1320</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -2623,7 +2694,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">resource<wbr>Color<wbr>Field<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/scheduler/types/scheduler-types.d.ts:1318</li>
+						<li>Defined in src/scheduler/types/scheduler-types.d.ts:1335</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -2643,7 +2714,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">spanned<wbr>Event<wbr>Placement<span class="tsd-signature-symbol">:</span> <a href="../modules/_scheduler_types_enums_d_.html#spannedeventplacement" class="tsd-signature-type">SpannedEventPlacement</a></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/scheduler/types/scheduler-types.d.ts:1289</li>
+						<li>Defined in src/scheduler/types/scheduler-types.d.ts:1306</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -2664,7 +2735,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">template<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span>props<span class="tsd-signature-symbol">: </span><a href="_scheduler_types_scheduler_types_d_.eventmodel.html" class="tsd-signature-type">EventModel</a><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><span class="tsd-signature-type">ReactNode</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/scheduler/types/scheduler-types.d.ts:1282</li>
+						<li>Defined in src/scheduler/types/scheduler-types.d.ts:1285</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">

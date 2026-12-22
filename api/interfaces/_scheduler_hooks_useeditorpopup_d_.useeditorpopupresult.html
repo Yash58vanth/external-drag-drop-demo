@@ -2391,6 +2391,9 @@ img {
 					<a href="_scheduler_hooks_useeditorpopup_d_.useeditorpopupresult.html#formstate" class="tsd-kind-icon">form<wbr>State</a>
 				</li>
 				<li class=" tsd-kind-property tsd-parent-kind-interface">
+					<a href="_scheduler_hooks_useeditorpopup_d_.useeditorpopupresult.html#handlebufferchange" class="tsd-kind-icon">handle<wbr>Buffer<wbr>Change</a>
+				</li>
+				<li class=" tsd-kind-property tsd-parent-kind-interface">
 					<a href="_scheduler_hooks_useeditorpopup_d_.useeditorpopupresult.html#handledescriptionchange" class="tsd-kind-icon">handle<wbr>Description<wbr>Change</a>
 				</li>
 				<li class=" tsd-kind-property tsd-parent-kind-interface">
@@ -2531,6 +2534,7 @@ img {
 							<li class="tsd-kind-property tsd-parent-kind-interface"><a href="_scheduler_hooks_useeditorpopup_d_.useeditorpopupresult.html#endtimeonly" class="tsd-kind-icon">end<wbr>Time<wbr>Only</a></li>
 							<li class="tsd-kind-property tsd-parent-kind-interface"><a href="_scheduler_hooks_useeditorpopup_d_.useeditorpopupresult.html#formref" class="tsd-kind-icon">form<wbr>Ref</a></li>
 							<li class="tsd-kind-property tsd-parent-kind-interface"><a href="_scheduler_hooks_useeditorpopup_d_.useeditorpopupresult.html#formstate" class="tsd-kind-icon">form<wbr>State</a></li>
+							<li class="tsd-kind-property tsd-parent-kind-interface"><a href="_scheduler_hooks_useeditorpopup_d_.useeditorpopupresult.html#handlebufferchange" class="tsd-kind-icon">handle<wbr>Buffer<wbr>Change</a></li>
 							<li class="tsd-kind-property tsd-parent-kind-interface"><a href="_scheduler_hooks_useeditorpopup_d_.useeditorpopupresult.html#handledescriptionchange" class="tsd-kind-icon">handle<wbr>Description<wbr>Change</a></li>
 							<li class="tsd-kind-property tsd-parent-kind-interface"><a href="_scheduler_hooks_useeditorpopup_d_.useeditorpopupresult.html#handleenddatechange" class="tsd-kind-icon">handle<wbr>End<wbr>Date<wbr>Change</a></li>
 							<li class="tsd-kind-property tsd-parent-kind-interface"><a href="_scheduler_hooks_useeditorpopup_d_.useeditorpopupresult.html#handleendtimechange" class="tsd-kind-icon">handle<wbr>End<wbr>Time<wbr>Change</a></li>
@@ -2579,7 +2583,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">action<span class="tsd-signature-symbol">:</span> <a href="../modules/_scheduler_types_enums_d_.html#crudaction" class="tsd-signature-type">CrudAction</a></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/scheduler/hooks/useEditorPopup.d.ts:45</li>
+						<li>Defined in src/scheduler/hooks/useEditorPopup.d.ts:46</li>
 					</ul>
 				</aside>
 			</section>
@@ -2589,7 +2593,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">close<wbr>Recurrence<wbr>Editor<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><span class="tsd-signature-type">void</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/scheduler/hooks/useEditorPopup.d.ts:38</li>
+						<li>Defined in src/scheduler/hooks/useEditorPopup.d.ts:39</li>
 					</ul>
 				</aside>
 				<div class="tsd-type-declaration">
@@ -2614,7 +2618,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">current<wbr>Cell<wbr>Group<wbr>Index<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">number</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/scheduler/hooks/useEditorPopup.d.ts:52</li>
+						<li>Defined in src/scheduler/hooks/useEditorPopup.d.ts:53</li>
 					</ul>
 				</aside>
 			</section>
@@ -2654,7 +2658,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">form<wbr>Ref<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">RefObject</span><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">IFormValidator</span><span class="tsd-signature-symbol">&gt;</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/scheduler/hooks/useEditorPopup.d.ts:43</li>
+						<li>Defined in src/scheduler/hooks/useEditorPopup.d.ts:44</li>
 					</ul>
 				</aside>
 			</section>
@@ -2664,9 +2668,43 @@ img {
 				<div class="tsd-signature tsd-kind-icon">form<wbr>State<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">FormState</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/scheduler/hooks/useEditorPopup.d.ts:41</li>
+						<li>Defined in src/scheduler/hooks/useEditorPopup.d.ts:42</li>
 					</ul>
 				</aside>
+			</section>
+			<section class="tsd-panel tsd-member tsd-kind-property tsd-parent-kind-interface">
+				<a name="handlebufferchange" class="tsd-anchor"></a>
+				<h3>handle<wbr>Buffer<wbr>Change</h3>
+				<div class="tsd-signature tsd-kind-icon">handle<wbr>Buffer<wbr>Change<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span>field<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">"preBuffer"</span><span class="tsd-signature-symbol"> | </span><span class="tsd-signature-type">"postBuffer"</span>, value<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">number</span><span class="tsd-signature-symbol"> | </span><span class="tsd-signature-type">null</span><span class="tsd-signature-symbol"> | </span><span class="tsd-signature-type">undefined</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><span class="tsd-signature-type">void</span></div>
+				<aside class="tsd-sources">
+					<ul>
+						<li>Defined in src/scheduler/hooks/useEditorPopup.d.ts:27</li>
+					</ul>
+				</aside>
+				<div class="tsd-type-declaration">
+					<h4>Type declaration</h4>
+					<ul class="tsd-parameters">
+						<li class="tsd-parameter-siganture">
+							<ul class="tsd-signatures tsd-kind-type-literal tsd-parent-kind-property">
+								<li class="tsd-signature tsd-kind-icon"><span class="tsd-signature-symbol">(</span>field<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">"preBuffer"</span><span class="tsd-signature-symbol"> | </span><span class="tsd-signature-type">"postBuffer"</span>, value<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">number</span><span class="tsd-signature-symbol"> | </span><span class="tsd-signature-type">null</span><span class="tsd-signature-symbol"> | </span><span class="tsd-signature-type">undefined</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">void</span></li>
+							</ul>
+							<ul class="tsd-descriptions">
+								<li class="tsd-description">
+									<h4 class="tsd-parameters-title">Parameters</h4>
+									<ul class="tsd-parameters">
+										<li>
+											<h5>field: <span class="tsd-signature-type">"preBuffer"</span><span class="tsd-signature-symbol"> | </span><span class="tsd-signature-type">"postBuffer"</span></h5>
+										</li>
+										<li>
+											<h5>value: <span class="tsd-signature-type">number</span><span class="tsd-signature-symbol"> | </span><span class="tsd-signature-type">null</span><span class="tsd-signature-symbol"> | </span><span class="tsd-signature-type">undefined</span></h5>
+										</li>
+									</ul>
+									<h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">void</span></h4>
+								</li>
+							</ul>
+						</li>
+					</ul>
+				</div>
 			</section>
 			<section class="tsd-panel tsd-member tsd-kind-property tsd-parent-kind-interface">
 				<a name="handledescriptionchange" class="tsd-anchor"></a>
@@ -2674,7 +2712,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">handle<wbr>Description<wbr>Change<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span>args<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">TextAreaChangeEvent</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><span class="tsd-signature-type">void</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/scheduler/hooks/useEditorPopup.d.ts:27</li>
+						<li>Defined in src/scheduler/hooks/useEditorPopup.d.ts:28</li>
 					</ul>
 				</aside>
 				<div class="tsd-type-declaration">
@@ -2705,7 +2743,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">handle<wbr>End<wbr>Date<wbr>Change<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span>args<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">CalendarChangeEvent</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><span class="tsd-signature-type">void</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/scheduler/hooks/useEditorPopup.d.ts:30</li>
+						<li>Defined in src/scheduler/hooks/useEditorPopup.d.ts:31</li>
 					</ul>
 				</aside>
 				<div class="tsd-type-declaration">
@@ -2736,7 +2774,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">handle<wbr>End<wbr>Time<wbr>Change<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span>args<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">CalendarChangeEvent</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><span class="tsd-signature-type">void</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/scheduler/hooks/useEditorPopup.d.ts:31</li>
+						<li>Defined in src/scheduler/hooks/useEditorPopup.d.ts:32</li>
 					</ul>
 				</aside>
 				<div class="tsd-type-declaration">
@@ -2767,7 +2805,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">handle<wbr>End<wbr>Timezone<wbr>Change<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span>args<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">ChangeEvent</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><span class="tsd-signature-type">void</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/scheduler/hooks/useEditorPopup.d.ts:36</li>
+						<li>Defined in src/scheduler/hooks/useEditorPopup.d.ts:37</li>
 					</ul>
 				</aside>
 				<div class="tsd-type-declaration">
@@ -2798,7 +2836,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">handle<wbr>IsAll<wbr>Day<wbr>Change<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span>args<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">CheckboxChangeEvent</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><span class="tsd-signature-type">void</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/scheduler/hooks/useEditorPopup.d.ts:32</li>
+						<li>Defined in src/scheduler/hooks/useEditorPopup.d.ts:33</li>
 					</ul>
 				</aside>
 				<div class="tsd-type-declaration">
@@ -2860,7 +2898,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">handle<wbr>Recurrence<wbr>Rule<wbr>Change<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span>args<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><span class="tsd-signature-type">void</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/scheduler/hooks/useEditorPopup.d.ts:33</li>
+						<li>Defined in src/scheduler/hooks/useEditorPopup.d.ts:34</li>
 					</ul>
 				</aside>
 				<div class="tsd-type-declaration">
@@ -2891,7 +2929,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">handle<wbr>Repeat<wbr>Mode<wbr>Change<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span>args<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">ChangeEvent</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><span class="tsd-signature-type">void</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/scheduler/hooks/useEditorPopup.d.ts:34</li>
+						<li>Defined in src/scheduler/hooks/useEditorPopup.d.ts:35</li>
 					</ul>
 				</aside>
 				<div class="tsd-type-declaration">
@@ -2922,7 +2960,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">handle<wbr>Resource<wbr>Change<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span>resourceIndex<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">number</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><span class="tsd-signature-symbol">(</span>args<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">ChangeEvent</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><span class="tsd-signature-type">void</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/scheduler/hooks/useEditorPopup.d.ts:51</li>
+						<li>Defined in src/scheduler/hooks/useEditorPopup.d.ts:52</li>
 					</ul>
 				</aside>
 				<div class="tsd-type-declaration">
@@ -2971,7 +3009,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">handle<wbr>Start<wbr>Date<wbr>Change<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span>args<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">CalendarChangeEvent</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><span class="tsd-signature-type">void</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/scheduler/hooks/useEditorPopup.d.ts:28</li>
+						<li>Defined in src/scheduler/hooks/useEditorPopup.d.ts:29</li>
 					</ul>
 				</aside>
 				<div class="tsd-type-declaration">
@@ -3002,7 +3040,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">handle<wbr>Start<wbr>Time<wbr>Change<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span>args<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">CalendarChangeEvent</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><span class="tsd-signature-type">void</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/scheduler/hooks/useEditorPopup.d.ts:29</li>
+						<li>Defined in src/scheduler/hooks/useEditorPopup.d.ts:30</li>
 					</ul>
 				</aside>
 				<div class="tsd-type-declaration">
@@ -3033,7 +3071,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">handle<wbr>Start<wbr>Timezone<wbr>Change<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span>args<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">ChangeEvent</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><span class="tsd-signature-type">void</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/scheduler/hooks/useEditorPopup.d.ts:35</li>
+						<li>Defined in src/scheduler/hooks/useEditorPopup.d.ts:36</li>
 					</ul>
 				</aside>
 				<div class="tsd-type-declaration">
@@ -3095,7 +3133,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">handle<wbr>Use<wbr>Timezone<wbr>Change<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span>args<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">CheckboxChangeEvent</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><span class="tsd-signature-type">void</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/scheduler/hooks/useEditorPopup.d.ts:37</li>
+						<li>Defined in src/scheduler/hooks/useEditorPopup.d.ts:38</li>
 					</ul>
 				</aside>
 				<div class="tsd-type-declaration">
@@ -3182,7 +3220,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">on<wbr>Edit<wbr>Event<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span>eventData<span class="tsd-signature-symbol">: </span><a href="_scheduler_types_scheduler_types_d_.eventmodel.html" class="tsd-signature-type">EventModel</a>, action<span class="tsd-signature-symbol">?: </span><a href="../modules/_scheduler_types_enums_d_.html#editaction" class="tsd-signature-type">EditAction</a><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><span class="tsd-signature-type">void</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/scheduler/hooks/useEditorPopup.d.ts:39</li>
+						<li>Defined in src/scheduler/hooks/useEditorPopup.d.ts:40</li>
 					</ul>
 				</aside>
 				<div class="tsd-type-declaration">
@@ -3247,7 +3285,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">on<wbr>More<wbr>Details<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span>cellData<span class="tsd-signature-symbol">: </span><a href="_scheduler_types_scheduler_types_d_.schedulercellclickevent.html" class="tsd-signature-type">SchedulerCellClickEvent</a><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><span class="tsd-signature-type">void</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/scheduler/hooks/useEditorPopup.d.ts:40</li>
+						<li>Defined in src/scheduler/hooks/useEditorPopup.d.ts:41</li>
 					</ul>
 				</aside>
 				<div class="tsd-type-declaration">
@@ -3288,7 +3326,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">original<wbr>Data<span class="tsd-signature-symbol">:</span> <a href="_scheduler_types_scheduler_types_d_.eventmodel.html" class="tsd-signature-type">EventModel</a></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/scheduler/hooks/useEditorPopup.d.ts:46</li>
+						<li>Defined in src/scheduler/hooks/useEditorPopup.d.ts:47</li>
 					</ul>
 				</aside>
 			</section>
@@ -3318,7 +3356,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">repeat<wbr>Data<span class="tsd-signature-symbol">:</span> <a href="../modules/_recurrence_editor_types_d_.html#dropdowndata" class="tsd-signature-type">DropdownData</a><span class="tsd-signature-symbol">[]</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/scheduler/hooks/useEditorPopup.d.ts:47</li>
+						<li>Defined in src/scheduler/hooks/useEditorPopup.d.ts:48</li>
 					</ul>
 				</aside>
 			</section>
@@ -3338,7 +3376,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">resource<wbr>Values<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Record</span><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> | </span><span class="tsd-signature-type">number</span><span class="tsd-signature-symbol"> | </span><span class="tsd-signature-symbol">(</span><span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> | </span><span class="tsd-signature-type">number</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">[]</span><span class="tsd-signature-symbol">&gt;</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/scheduler/hooks/useEditorPopup.d.ts:49</li>
+						<li>Defined in src/scheduler/hooks/useEditorPopup.d.ts:50</li>
 					</ul>
 				</aside>
 			</section>
@@ -3348,7 +3386,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">set<wbr>Form<wbr>State<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span>state<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">FormState</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><span class="tsd-signature-type">void</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/scheduler/hooks/useEditorPopup.d.ts:42</li>
+						<li>Defined in src/scheduler/hooks/useEditorPopup.d.ts:43</li>
 					</ul>
 				</aside>
 				<div class="tsd-type-declaration">
@@ -3389,7 +3427,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">set<wbr>Resource<wbr>Values<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Dispatch</span><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">SetStateAction</span><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">Record</span><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> | </span><span class="tsd-signature-type">number</span><span class="tsd-signature-symbol"> | </span><span class="tsd-signature-symbol">(</span><span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> | </span><span class="tsd-signature-type">number</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">[]</span><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">&gt;</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/scheduler/hooks/useEditorPopup.d.ts:50</li>
+						<li>Defined in src/scheduler/hooks/useEditorPopup.d.ts:51</li>
 					</ul>
 				</aside>
 			</section>
@@ -3439,7 +3477,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">timezone<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/scheduler/hooks/useEditorPopup.d.ts:48</li>
+						<li>Defined in src/scheduler/hooks/useEditorPopup.d.ts:49</li>
 					</ul>
 				</aside>
 			</section>
@@ -3449,7 +3487,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">validate<wbr>Required<wbr>Fields<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span>getString<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">(</span>key<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> | </span><span class="tsd-signature-type">null</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/scheduler/hooks/useEditorPopup.d.ts:44</li>
+						<li>Defined in src/scheduler/hooks/useEditorPopup.d.ts:45</li>
 					</ul>
 				</aside>
 				<div class="tsd-type-declaration">

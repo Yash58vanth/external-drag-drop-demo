@@ -2367,6 +2367,9 @@ img {
 			<a href="_scheduler_utils_dimension_util_d_.html#getresourcerowheightstyle" class="tsd-kind-icon">get<wbr>Resource<wbr>Row<wbr>Height<wbr>Style</a>
 		</li>
 		<li class=" tsd-kind-function tsd-parent-kind-external-module tsd-is-private">
+			<a href="_scheduler_utils_dimension_util_d_.html#calculatestackedheight" class="tsd-kind-icon">calculate<wbr>Stacked<wbr>Height</a>
+		</li>
+		<li class=" tsd-kind-function tsd-parent-kind-external-module tsd-is-private">
 			<a href="_scheduler_utils_dimension_util_d_.html#getcelldimensions" class="tsd-kind-icon">get<wbr>Cell<wbr>Dimensions</a>
 		</li>
 		<li class=" tsd-kind-function tsd-parent-kind-external-module tsd-is-private">
@@ -2389,6 +2392,7 @@ img {
 					<section class="tsd-index-section tsd-is-private tsd-is-private-protected">
 						<h3>Functions</h3>
 						<ul class="tsd-index-list">
+							<li class="tsd-kind-function tsd-parent-kind-external-module tsd-is-private"><a href="_scheduler_utils_dimension_util_d_.html#calculatestackedheight" class="tsd-kind-icon">calculate<wbr>Stacked<wbr>Height</a></li>
 							<li class="tsd-kind-function tsd-parent-kind-external-module tsd-is-private"><a href="_scheduler_utils_dimension_util_d_.html#getcelldimensions" class="tsd-kind-icon">get<wbr>Cell<wbr>Dimensions</a></li>
 							<li class="tsd-kind-function tsd-parent-kind-external-module tsd-is-private"><a href="_scheduler_utils_dimension_util_d_.html#gettimelineeventheight" class="tsd-kind-icon">get<wbr>Timeline<wbr>Event<wbr>Height</a></li>
 						</ul>
@@ -2404,7 +2408,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">get<wbr>Resource<wbr>Row<wbr>Height<wbr>Style<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">ResourceRowHeightStyleArgs</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/scheduler/utils/dimension-util.d.ts:43</li>
+						<li>Defined in src/scheduler/utils/dimension-util.d.ts:57</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -2447,6 +2451,69 @@ img {
 		</section>
 		<section class="tsd-panel-group tsd-member-group tsd-is-private tsd-is-private-protected">
 			<h2>Functions</h2>
+			<section class="tsd-panel tsd-member tsd-kind-function tsd-parent-kind-external-module tsd-is-private">
+				<a name="calculatestackedheight" class="tsd-anchor"></a>
+				<h3><span class="tsd-flag ts-flagPrivate">Private</span> calculate<wbr>Stacked<wbr>Height</h3>
+				<ul class="tsd-signatures tsd-kind-function tsd-parent-kind-external-module tsd-is-private">
+					<li class="tsd-signature tsd-kind-icon">calculate<wbr>Stacked<wbr>Height<span class="tsd-signature-symbol">(</span>stackCount<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">number</span>, eventHeight<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">number</span>, eventGap<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">number</span>, trailingHeight<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">number</span>, spacing<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">number</span>, availableHeight<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">number</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">number</span></li>
+				</ul>
+				<ul class="tsd-descriptions">
+					<li class="tsd-description">
+						<aside class="tsd-sources">
+							<ul>
+								<li>Defined in src/scheduler/utils/dimension-util.d.ts:30</li>
+							</ul>
+						</aside>
+						<div class="tsd-comment tsd-typography">
+							<div class="lead">
+								<p>Height needed to stack events in one row or cell: the events with their gaps, plus the trailing room, plus any
+								view-specific spacing, never below the available height. Used by Month and the time-scale-disabled vertical views.</p>
+							</div>
+						</div>
+						<h4 class="tsd-parameters-title">Parameters</h4>
+						<ul class="tsd-parameters">
+							<li>
+								<h5>stackCount: <span class="tsd-signature-type">number</span></h5>
+								<div class="tsd-comment tsd-typography">
+									<p>Number of stacked events.</p>
+								</div>
+							</li>
+							<li>
+								<h5>eventHeight: <span class="tsd-signature-type">number</span></h5>
+								<div class="tsd-comment tsd-typography">
+									<p>Height of one event in pixels.</p>
+								</div>
+							</li>
+							<li>
+								<h5>eventGap: <span class="tsd-signature-type">number</span></h5>
+								<div class="tsd-comment tsd-typography">
+									<p>Gap between stacked events in pixels.</p>
+								</div>
+							</li>
+							<li>
+								<h5>trailingHeight: <span class="tsd-signature-type">number</span></h5>
+								<div class="tsd-comment tsd-typography">
+									<p>Room after the last event: the more indicator, or a whitespace slot. <code>0</code> for none.</p>
+								</div>
+							</li>
+							<li>
+								<h5>spacing: <span class="tsd-signature-type">number</span></h5>
+								<div class="tsd-comment tsd-typography">
+									<p>Other fixed height of the view, such as the date header and padding.</p>
+								</div>
+							</li>
+							<li>
+								<h5>availableHeight: <span class="tsd-signature-type">number</span></h5>
+								<div class="tsd-comment tsd-typography">
+									<p>Height already available; the result is never smaller.</p>
+								</div>
+							</li>
+						</ul>
+						<h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">number</span></h4>
+						<p>Required height in pixels.</p>
+					</li>
+				</ul>
+			</section>
 			<section class="tsd-panel tsd-member tsd-kind-function tsd-parent-kind-external-module tsd-is-private">
 				<a name="getcelldimensions" class="tsd-anchor"></a>
 				<h3><span class="tsd-flag ts-flagPrivate">Private</span> get<wbr>Cell<wbr>Dimensions</h3>
@@ -2499,7 +2566,7 @@ img {
 					<li class="tsd-description">
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/scheduler/utils/dimension-util.d.ts:24</li>
+								<li>Defined in src/scheduler/utils/dimension-util.d.ts:38</li>
 							</ul>
 						</aside>
 						<div class="tsd-comment tsd-typography">

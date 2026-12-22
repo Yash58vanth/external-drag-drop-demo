@@ -2382,10 +2382,19 @@ img {
 					<a href="_scheduler_services_positioningservice_d_.positioningservice.html#calculatetopposition" class="tsd-kind-icon">calculate<wbr>Top<wbr>Position</a>
 				</li>
 				<li class=" tsd-kind-method tsd-parent-kind-class tsd-is-static">
+					<a href="_scheduler_services_positioningservice_d_.positioningservice.html#getbufferspans" class="tsd-kind-icon">get<wbr>Buffer<wbr>Spans</a>
+				</li>
+				<li class=" tsd-kind-method tsd-parent-kind-class tsd-is-static">
 					<a href="_scheduler_services_positioningservice_d_.positioningservice.html#getoverflowdirection" class="tsd-kind-icon">get<wbr>Overflow<wbr>Direction</a>
 				</li>
 				<li class=" tsd-kind-method tsd-parent-kind-class tsd-is-static">
 					<a href="_scheduler_services_positioningservice_d_.positioningservice.html#getpositionmapforevent" class="tsd-kind-icon">get<wbr>Position<wbr>Map<wbr>For<wbr>Event</a>
+				</li>
+				<li class=" tsd-kind-method tsd-parent-kind-class tsd-is-static">
+					<a href="_scheduler_services_positioningservice_d_.positioningservice.html#gettimelinebufferblocks" class="tsd-kind-icon">get<wbr>Timeline<wbr>Buffer<wbr>Blocks</a>
+				</li>
+				<li class=" tsd-kind-method tsd-parent-kind-class tsd-is-static">
+					<a href="_scheduler_services_positioningservice_d_.positioningservice.html#getverticalbufferblocks" class="tsd-kind-icon">get<wbr>Vertical<wbr>Buffer<wbr>Blocks</a>
 				</li>
 				<li class=" tsd-kind-method tsd-parent-kind-class tsd-is-static">
 					<a href="_scheduler_services_positioningservice_d_.positioningservice.html#initializepositionmaps" class="tsd-kind-icon">initialize<wbr>Position<wbr>Maps</a>
@@ -2432,8 +2441,11 @@ img {
 							<li class="tsd-kind-method tsd-parent-kind-class tsd-is-static"><a href="_scheduler_services_positioningservice_d_.positioningservice.html#calculateheight" class="tsd-kind-icon">calculate<wbr>Height</a></li>
 							<li class="tsd-kind-method tsd-parent-kind-class tsd-is-static"><a href="_scheduler_services_positioningservice_d_.positioningservice.html#calculatepositionstyles" class="tsd-kind-icon">calculate<wbr>Position<wbr>Styles</a></li>
 							<li class="tsd-kind-method tsd-parent-kind-class tsd-is-static"><a href="_scheduler_services_positioningservice_d_.positioningservice.html#calculatetopposition" class="tsd-kind-icon">calculate<wbr>Top<wbr>Position</a></li>
+							<li class="tsd-kind-method tsd-parent-kind-class tsd-is-static"><a href="_scheduler_services_positioningservice_d_.positioningservice.html#getbufferspans" class="tsd-kind-icon">get<wbr>Buffer<wbr>Spans</a></li>
 							<li class="tsd-kind-method tsd-parent-kind-class tsd-is-static"><a href="_scheduler_services_positioningservice_d_.positioningservice.html#getoverflowdirection" class="tsd-kind-icon">get<wbr>Overflow<wbr>Direction</a></li>
 							<li class="tsd-kind-method tsd-parent-kind-class tsd-is-static"><a href="_scheduler_services_positioningservice_d_.positioningservice.html#getpositionmapforevent" class="tsd-kind-icon">get<wbr>Position<wbr>Map<wbr>For<wbr>Event</a></li>
+							<li class="tsd-kind-method tsd-parent-kind-class tsd-is-static"><a href="_scheduler_services_positioningservice_d_.positioningservice.html#gettimelinebufferblocks" class="tsd-kind-icon">get<wbr>Timeline<wbr>Buffer<wbr>Blocks</a></li>
+							<li class="tsd-kind-method tsd-parent-kind-class tsd-is-static"><a href="_scheduler_services_positioningservice_d_.positioningservice.html#getverticalbufferblocks" class="tsd-kind-icon">get<wbr>Vertical<wbr>Buffer<wbr>Blocks</a></li>
 							<li class="tsd-kind-method tsd-parent-kind-class tsd-is-static"><a href="_scheduler_services_positioningservice_d_.positioningservice.html#initializepositionmaps" class="tsd-kind-icon">initialize<wbr>Position<wbr>Maps</a></li>
 							<li class="tsd-kind-method tsd-parent-kind-class tsd-is-static"><a href="_scheduler_services_positioningservice_d_.positioningservice.html#setindexposition" class="tsd-kind-icon">set<wbr>Index<wbr>Position</a></li>
 						</ul>
@@ -2691,6 +2703,67 @@ img {
 				</ul>
 			</section>
 			<section class="tsd-panel tsd-member tsd-kind-method tsd-parent-kind-class tsd-is-static">
+				<a name="getbufferspans" class="tsd-anchor"></a>
+				<h3><span class="tsd-flag ts-flagStatic">Static</span> get<wbr>Buffer<wbr>Spans</h3>
+				<ul class="tsd-signatures tsd-kind-method tsd-parent-kind-class tsd-is-static">
+					<li class="tsd-signature tsd-kind-icon">get<wbr>Buffer<wbr>Spans<span class="tsd-signature-symbol">(</span>event<span class="tsd-signature-symbol">: </span><a href="../interfaces/_scheduler_types_scheduler_types_d_.eventmodel.html" class="tsd-signature-type">EventModel</a>, segmentStart<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">Date</span>, segmentEnd<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">Date</span>, startHour<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">string</span>, endHour<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">string</span>, enabled<span class="tsd-signature-symbol">?: </span><span class="tsd-signature-type">boolean</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">: </span><a href="../interfaces/_scheduler_types_internal_interface_d_.eventbufferblock.html" class="tsd-signature-type">EventBufferBlock</a><span class="tsd-signature-symbol">[]</span></li>
+				</ul>
+				<ul class="tsd-descriptions">
+					<li class="tsd-description">
+						<aside class="tsd-sources">
+							<ul>
+								<li>Defined in src/scheduler/services/PositioningService.d.ts:129</li>
+							</ul>
+						</aside>
+						<div class="tsd-comment tsd-typography">
+							<div class="lead">
+								<p>Returns the visible pre- and post-buffer spans of an event segment on one day, clipped to the scheduler hours
+									and to the day. A pre-buffer is only shown on the segment that holds the event start, a post-buffer on the one
+								that holds the end. Buffer edges come from elapsed time, so the visible minutes follow the wall clock across DST.</p>
+							</div>
+						</div>
+						<h4 class="tsd-parameters-title">Parameters</h4>
+						<ul class="tsd-parameters">
+							<li>
+								<h5>event: <a href="../interfaces/_scheduler_types_scheduler_types_d_.eventmodel.html" class="tsd-signature-type">EventModel</a></h5>
+								<div class="tsd-comment tsd-typography">
+									<p>The event</p>
+								</div>
+							</li>
+							<li>
+								<h5>segmentStart: <span class="tsd-signature-type">Date</span></h5>
+								<div class="tsd-comment tsd-typography">
+									<p>Start of the rendered segment</p>
+								</div>
+							</li>
+							<li>
+								<h5>segmentEnd: <span class="tsd-signature-type">Date</span></h5>
+								<div class="tsd-comment tsd-typography">
+									<p>End of the rendered segment</p>
+								</div>
+							</li>
+							<li>
+								<h5>startHour: <span class="tsd-signature-type">string</span></h5>
+								<div class="tsd-comment tsd-typography">
+									<p>Scheduler start hour</p>
+								</div>
+							</li>
+							<li>
+								<h5>endHour: <span class="tsd-signature-type">string</span></h5>
+								<div class="tsd-comment tsd-typography">
+									<p>Scheduler end hour</p>
+								</div>
+							</li>
+							<li>
+								<h5><span class="tsd-flag ts-flagOptional">Optional</span> enabled: <span class="tsd-signature-type">boolean</span></h5>
+							</li>
+						</ul>
+						<h4 class="tsd-returns-title">Returns <a href="../interfaces/_scheduler_types_internal_interface_d_.eventbufferblock.html" class="tsd-signature-type">EventBufferBlock</a><span class="tsd-signature-symbol">[]</span></h4>
+						<p>Visible buffer spans (without style)</p>
+					</li>
+				</ul>
+			</section>
+			<section class="tsd-panel tsd-member tsd-kind-method tsd-parent-kind-class tsd-is-static">
 				<a name="getoverflowdirection" class="tsd-anchor"></a>
 				<h3><span class="tsd-flag ts-flagStatic">Static</span> get<wbr>Overflow<wbr>Direction</h3>
 				<ul class="tsd-signatures tsd-kind-method tsd-parent-kind-class tsd-is-static">
@@ -2809,6 +2882,127 @@ img {
 						</ul>
 						<h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">Map</span><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">boolean</span><span class="tsd-signature-symbol">[]</span><span class="tsd-signature-symbol">&gt;</span></h4>
 						<p>The position map for the event</p>
+					</li>
+				</ul>
+			</section>
+			<section class="tsd-panel tsd-member tsd-kind-method tsd-parent-kind-class tsd-is-static">
+				<a name="gettimelinebufferblocks" class="tsd-anchor"></a>
+				<h3><span class="tsd-flag ts-flagStatic">Static</span> get<wbr>Timeline<wbr>Buffer<wbr>Blocks</h3>
+				<ul class="tsd-signatures tsd-kind-method tsd-parent-kind-class tsd-is-static">
+					<li class="tsd-signature tsd-kind-icon">get<wbr>Timeline<wbr>Buffer<wbr>Blocks<span class="tsd-signature-symbol">(</span>event<span class="tsd-signature-symbol">: </span><a href="../interfaces/_scheduler_types_scheduler_types_d_.eventmodel.html" class="tsd-signature-type">EventModel</a>, segmentStart<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">Date</span>, segmentEnd<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">Date</span>, startHour<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">string</span>, endHour<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">string</span>, pixelsPerMinute<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">number</span>, enabled<span class="tsd-signature-symbol">?: </span><span class="tsd-signature-type">boolean</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">: </span><a href="../interfaces/_scheduler_types_internal_interface_d_.eventbufferblock.html" class="tsd-signature-type">EventBufferBlock</a><span class="tsd-signature-symbol">[]</span></li>
+				</ul>
+				<ul class="tsd-descriptions">
+					<li class="tsd-description">
+						<aside class="tsd-sources">
+							<ul>
+								<li>Defined in src/scheduler/services/PositioningService.d.ts:154</li>
+							</ul>
+						</aside>
+						<div class="tsd-comment tsd-typography">
+							<div class="lead">
+								<p>Returns the buffer blocks of a timeline event, placed before and after the event on the time axis.</p>
+							</div>
+						</div>
+						<h4 class="tsd-parameters-title">Parameters</h4>
+						<ul class="tsd-parameters">
+							<li>
+								<h5>event: <a href="../interfaces/_scheduler_types_scheduler_types_d_.eventmodel.html" class="tsd-signature-type">EventModel</a></h5>
+								<div class="tsd-comment tsd-typography">
+									<p>The event</p>
+								</div>
+							</li>
+							<li>
+								<h5>segmentStart: <span class="tsd-signature-type">Date</span></h5>
+								<div class="tsd-comment tsd-typography">
+									<p>Start of the rendered segment</p>
+								</div>
+							</li>
+							<li>
+								<h5>segmentEnd: <span class="tsd-signature-type">Date</span></h5>
+								<div class="tsd-comment tsd-typography">
+									<p>End of the rendered segment</p>
+								</div>
+							</li>
+							<li>
+								<h5>startHour: <span class="tsd-signature-type">string</span></h5>
+								<div class="tsd-comment tsd-typography">
+									<p>Scheduler start hour</p>
+								</div>
+							</li>
+							<li>
+								<h5>endHour: <span class="tsd-signature-type">string</span></h5>
+								<div class="tsd-comment tsd-typography">
+									<p>Scheduler end hour</p>
+								</div>
+							</li>
+							<li>
+								<h5>pixelsPerMinute: <span class="tsd-signature-type">number</span></h5>
+								<div class="tsd-comment tsd-typography">
+									<p>Timeline pixels per minute</p>
+								</div>
+							</li>
+							<li>
+								<h5><span class="tsd-flag ts-flagOptional">Optional</span> enabled: <span class="tsd-signature-type">boolean</span></h5>
+							</li>
+						</ul>
+						<h4 class="tsd-returns-title">Returns <a href="../interfaces/_scheduler_types_internal_interface_d_.eventbufferblock.html" class="tsd-signature-type">EventBufferBlock</a><span class="tsd-signature-symbol">[]</span></h4>
+						<p>Buffer blocks with style</p>
+					</li>
+				</ul>
+			</section>
+			<section class="tsd-panel tsd-member tsd-kind-method tsd-parent-kind-class tsd-is-static">
+				<a name="getverticalbufferblocks" class="tsd-anchor"></a>
+				<h3><span class="tsd-flag ts-flagStatic">Static</span> get<wbr>Vertical<wbr>Buffer<wbr>Blocks</h3>
+				<ul class="tsd-signatures tsd-kind-method tsd-parent-kind-class tsd-is-static">
+					<li class="tsd-signature tsd-kind-icon">get<wbr>Vertical<wbr>Buffer<wbr>Blocks<span class="tsd-signature-symbol">(</span>segment<span class="tsd-signature-symbol">: </span><a href="../interfaces/_scheduler_types_internal_interface_d_.processedeventsdata.html" class="tsd-signature-type">ProcessedEventsData</a>, timeScale<span class="tsd-signature-symbol">: </span><a href="../interfaces/_scheduler_types_scheduler_types_d_.timescaleprops.html" class="tsd-signature-type">TimeScaleProps</a>, startHour<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">string</span>, endHour<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">string</span>, cellHeight<span class="tsd-signature-symbol">?: </span><span class="tsd-signature-type">number</span>, enabled<span class="tsd-signature-symbol">?: </span><span class="tsd-signature-type">boolean</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">: </span><a href="../interfaces/_scheduler_types_internal_interface_d_.eventbufferblock.html" class="tsd-signature-type">EventBufferBlock</a><span class="tsd-signature-symbol">[]</span></li>
+				</ul>
+				<ul class="tsd-descriptions">
+					<li class="tsd-description">
+						<aside class="tsd-sources">
+							<ul>
+								<li>Defined in src/scheduler/services/PositioningService.d.ts:141</li>
+							</ul>
+						</aside>
+						<div class="tsd-comment tsd-typography">
+							<div class="lead">
+								<p>Returns the buffer blocks of a vertical-view (Day, Week, Work Week) event segment, placed above and below the event.</p>
+							</div>
+						</div>
+						<h4 class="tsd-parameters-title">Parameters</h4>
+						<ul class="tsd-parameters">
+							<li>
+								<h5>segment: <a href="../interfaces/_scheduler_types_internal_interface_d_.processedeventsdata.html" class="tsd-signature-type">ProcessedEventsData</a></h5>
+								<div class="tsd-comment tsd-typography">
+									<p>The event segment</p>
+								</div>
+							</li>
+							<li>
+								<h5>timeScale: <a href="../interfaces/_scheduler_types_scheduler_types_d_.timescaleprops.html" class="tsd-signature-type">TimeScaleProps</a></h5>
+								<div class="tsd-comment tsd-typography">
+									<p>The time scale configuration</p>
+								</div>
+							</li>
+							<li>
+								<h5>startHour: <span class="tsd-signature-type">string</span></h5>
+								<div class="tsd-comment tsd-typography">
+									<p>Scheduler start hour</p>
+								</div>
+							</li>
+							<li>
+								<h5>endHour: <span class="tsd-signature-type">string</span></h5>
+								<div class="tsd-comment tsd-typography">
+									<p>Scheduler end hour</p>
+								</div>
+							</li>
+							<li>
+								<h5><span class="tsd-flag ts-flagOptional">Optional</span> cellHeight: <span class="tsd-signature-type">number</span></h5>
+							</li>
+							<li>
+								<h5><span class="tsd-flag ts-flagOptional">Optional</span> enabled: <span class="tsd-signature-type">boolean</span></h5>
+							</li>
+						</ul>
+						<h4 class="tsd-returns-title">Returns <a href="../interfaces/_scheduler_types_internal_interface_d_.eventbufferblock.html" class="tsd-signature-type">EventBufferBlock</a><span class="tsd-signature-symbol">[]</span></h4>
+						<p>Buffer blocks with style</p>
 					</li>
 				</ul>
 			</section>

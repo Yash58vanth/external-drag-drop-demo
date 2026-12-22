@@ -2373,7 +2373,16 @@ img {
 					<a href="_scheduler_types_internal_interface_d_.eventarialabeloptions.html#alldaylabel" class="tsd-kind-icon">all<wbr>Day<wbr>Label</a>
 				</li>
 				<li class=" tsd-kind-property tsd-parent-kind-interface">
+					<a href="_scheduler_types_internal_interface_d_.eventarialabeloptions.html#bufferminuteslabel" class="tsd-kind-icon">buffer<wbr>Minutes<wbr>Label</a>
+				</li>
+				<li class=" tsd-kind-property tsd-parent-kind-interface">
 					<a href="_scheduler_types_internal_interface_d_.eventarialabeloptions.html#locale" class="tsd-kind-icon">locale</a>
+				</li>
+				<li class=" tsd-kind-property tsd-parent-kind-interface">
+					<a href="_scheduler_types_internal_interface_d_.eventarialabeloptions.html#postbufferlabel" class="tsd-kind-icon">post<wbr>Buffer<wbr>Label</a>
+				</li>
+				<li class=" tsd-kind-property tsd-parent-kind-interface">
+					<a href="_scheduler_types_internal_interface_d_.eventarialabeloptions.html#prebufferlabel" class="tsd-kind-icon">pre<wbr>Buffer<wbr>Label</a>
 				</li>
 				<li class=" tsd-kind-property tsd-parent-kind-interface">
 					<a href="_scheduler_types_internal_interface_d_.eventarialabeloptions.html#recurringeventlabel" class="tsd-kind-icon">recurring<wbr>Event<wbr>Label</a>
@@ -2411,7 +2420,10 @@ img {
 						<ul class="tsd-index-list">
 							<li class="tsd-kind-property tsd-parent-kind-interface"><a href="_scheduler_types_internal_interface_d_.eventarialabeloptions.html#addtitlelabel" class="tsd-kind-icon">add<wbr>Title<wbr>Label</a></li>
 							<li class="tsd-kind-property tsd-parent-kind-interface"><a href="_scheduler_types_internal_interface_d_.eventarialabeloptions.html#alldaylabel" class="tsd-kind-icon">all<wbr>Day<wbr>Label</a></li>
+							<li class="tsd-kind-property tsd-parent-kind-interface"><a href="_scheduler_types_internal_interface_d_.eventarialabeloptions.html#bufferminuteslabel" class="tsd-kind-icon">buffer<wbr>Minutes<wbr>Label</a></li>
 							<li class="tsd-kind-property tsd-parent-kind-interface"><a href="_scheduler_types_internal_interface_d_.eventarialabeloptions.html#locale" class="tsd-kind-icon">locale</a></li>
+							<li class="tsd-kind-property tsd-parent-kind-interface"><a href="_scheduler_types_internal_interface_d_.eventarialabeloptions.html#postbufferlabel" class="tsd-kind-icon">post<wbr>Buffer<wbr>Label</a></li>
+							<li class="tsd-kind-property tsd-parent-kind-interface"><a href="_scheduler_types_internal_interface_d_.eventarialabeloptions.html#prebufferlabel" class="tsd-kind-icon">pre<wbr>Buffer<wbr>Label</a></li>
 							<li class="tsd-kind-property tsd-parent-kind-interface"><a href="_scheduler_types_internal_interface_d_.eventarialabeloptions.html#recurringeventlabel" class="tsd-kind-icon">recurring<wbr>Event<wbr>Label</a></li>
 							<li class="tsd-kind-property tsd-parent-kind-interface"><a href="_scheduler_types_internal_interface_d_.eventarialabeloptions.html#timeformat" class="tsd-kind-icon">time<wbr>Format</a></li>
 							<li class="tsd-kind-property tsd-parent-kind-interface"><a href="_scheduler_types_internal_interface_d_.eventarialabeloptions.html#to" class="tsd-kind-icon">to</a></li>
@@ -2453,6 +2465,21 @@ img {
 				</div>
 			</section>
 			<section class="tsd-panel tsd-member tsd-kind-property tsd-parent-kind-interface">
+				<a name="bufferminuteslabel" class="tsd-anchor"></a>
+				<h3><span class="tsd-flag ts-flagOptional">Optional</span> buffer<wbr>Minutes<wbr>Label</h3>
+				<div class="tsd-signature tsd-kind-icon">buffer<wbr>Minutes<wbr>Label<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span></div>
+				<aside class="tsd-sources">
+					<ul>
+						<li>Defined in src/scheduler/types/internal-interface.d.ts:279</li>
+					</ul>
+				</aside>
+				<div class="tsd-comment tsd-typography">
+					<div class="lead">
+						<p>Localized minutes text with a <code>{0}</code> placeholder. Defaults to &#39;{0} minutes&#39;.</p>
+					</div>
+				</div>
+			</section>
+			<section class="tsd-panel tsd-member tsd-kind-property tsd-parent-kind-interface">
 				<a name="locale" class="tsd-anchor"></a>
 				<h3><span class="tsd-flag ts-flagOptional">Optional</span> locale</h3>
 				<div class="tsd-signature tsd-kind-icon">locale<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span></div>
@@ -2464,6 +2491,36 @@ img {
 				<div class="tsd-comment tsd-typography">
 					<div class="lead">
 						<p>BCP-47 locale string. Defaults to &#39;en-US&#39;.</p>
+					</div>
+				</div>
+			</section>
+			<section class="tsd-panel tsd-member tsd-kind-property tsd-parent-kind-interface">
+				<a name="postbufferlabel" class="tsd-anchor"></a>
+				<h3><span class="tsd-flag ts-flagOptional">Optional</span> post<wbr>Buffer<wbr>Label</h3>
+				<div class="tsd-signature tsd-kind-icon">post<wbr>Buffer<wbr>Label<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span></div>
+				<aside class="tsd-sources">
+					<ul>
+						<li>Defined in src/scheduler/types/internal-interface.d.ts:277</li>
+					</ul>
+				</aside>
+				<div class="tsd-comment tsd-typography">
+					<div class="lead">
+						<p>Localized post-event buffer label; when omitted no buffer text is added.</p>
+					</div>
+				</div>
+			</section>
+			<section class="tsd-panel tsd-member tsd-kind-property tsd-parent-kind-interface">
+				<a name="prebufferlabel" class="tsd-anchor"></a>
+				<h3><span class="tsd-flag ts-flagOptional">Optional</span> pre<wbr>Buffer<wbr>Label</h3>
+				<div class="tsd-signature tsd-kind-icon">pre<wbr>Buffer<wbr>Label<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span></div>
+				<aside class="tsd-sources">
+					<ul>
+						<li>Defined in src/scheduler/types/internal-interface.d.ts:275</li>
+					</ul>
+				</aside>
+				<div class="tsd-comment tsd-typography">
+					<div class="lead">
+						<p>Localized pre-event buffer label; when omitted no buffer text is added.</p>
 					</div>
 				</div>
 			</section>
